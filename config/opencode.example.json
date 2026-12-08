@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "gramps": {
+        "type": "remote",
+        "url": "https://genealogy.weatherpath.ru:8443/mcp",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer ВСТАВЬТЕ_ВАШ_ТОКЕН"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Секреты и локальные файлы — не коммитить никогда
+.env
+*.env
+!*.example.yml
+!*.example.json
+*-token*
+token.txt
+caddy-root-ca.crt
+*.pcap
+*.log
