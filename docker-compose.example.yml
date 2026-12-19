@@ -1,11 +1,12 @@
 # Пример своего read-only MCP-инстанса рядом с сервером Gramps Web.
 # Требования: Docker Compose, Gramps Web уже работает (контейнер genealogy-web в сети genealogy_default).
-# Роль пользователя Gramps: Member (только чтение) или Editor (запись).
+# Роли Gramps Web: 0 Guest, 1 Member (чтение), 2 Contributor (внесение данных),
+# 3 Editor (запись), 4 Owner, 5 Admin. Read-only пользователю — --role 1.
 #
 # 1) Пользователь в Gramps Web (внутри контейнера genealogy-web):
 #    export SECRET_KEY=$(cat /app/secret/secret)
 #    python3 -m gramps_webapi --config /app/config/config.cfg \
-#      user add family-reader 'ПАРОЛЬ' --role 2 --email reader@example.com
+#      user add family-reader 'ПАРОЛЬ' --role 1 --email reader@example.com
 #
 # 2) docker compose up -d  →  MCP на http://<хост>:5051/mcp
 
